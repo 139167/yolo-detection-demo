@@ -1,0 +1,21 @@
+# 模型权重（Ultralytics 首次运行会自动下载）
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# 截图输出
+Cap/*.jpg
+Cap/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
